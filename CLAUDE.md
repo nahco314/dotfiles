@@ -55,7 +55,7 @@ A coding agent reading this file can understand the full picture of the machine 
 
 - OS: Ubuntu 22.04
 - Shell: Fish
-- Terminal: Ghostty (primary), Alacritty
+- Terminal: Rex (primary), Ghostty, Alacritty
 - Prompt: Starship (Gruvbox Dark theme)
 - Shell history: Atuin
 
